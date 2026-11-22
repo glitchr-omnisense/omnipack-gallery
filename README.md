@@ -14,19 +14,19 @@ recipe - shown by its photographs, in order.
   `ImageGallery`. The first segment is configurable (`gallery.path`).
 - `gallery_albums(limit, featured, taxon)` in Twig, two partials
   (`_album_card`, `_photos`), a neutral stylesheet on `--gallery-*` variables.
-- A back office on omnibase/admin: the albums with their photographs in
+- A back office on omnipack/admin: the albums with their photographs in
   order, **Publier** and **À la une**.
 - Written to be extended: an application's own entity (a realisation, a
   wedding, a dish) is a subclass of `Album`.
 
 Nothing else: it does not follow a work while it is being done (that is
-[omnibase/forge](https://github.com/glitchr-omnisense/omnibase-forge)), and it
+[omnipack/forge](https://github.com/glitchr-omnisense/omnipack-forge)), and it
 knows no trade. No scroll library, no animation tied to scrolling.
 
 ## Install
 
 ```bash
-composer require omnibase/gallery
+composer require omnipack/gallery
 ```
 
 ```php

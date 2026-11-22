@@ -1,16 +1,16 @@
 ---
-title: omnibase/gallery
+title: omnipack/gallery
 order: 1
 ---
 
-# omnibase/gallery
+# omnipack/gallery
 
-omnibase/gallery is the portfolio of a site of the omnibase family: albums of
+omnipack/gallery is the portfolio of a site of the omnibase family: albums of
 photographs - a sign maker's works, a studio's projects, a craftsman's
 before and after - listed, filtered by tag and by taxon, each with its
 photographs in order. Its namespace is `Base\Gallery\`; it needs
 omnisense/omnibase alone, and registers its back office screens when
-omnibase/admin is installed.
+omnipack/admin is installed.
 
 ## What it adds
 

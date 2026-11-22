@@ -6,7 +6,7 @@ order: 10
 # Installation and configuration
 
 ```bash
-composer require omnibase/gallery
+composer require omnipack/gallery
 ```
 
 ```php
@@ -28,7 +28,7 @@ bin/console assets:install public --symlink --relative                  # bundle
 bin/console cache:pool:clear --all                                      # omnibase keeps the routes in a pool
 ```
 
-It needs `omnisense/omnibase` alone; with `omnibase/admin` installed the back
+It needs `omnisense/omnibase` alone; with `omnipack/admin` installed the back
 office screens are registered as well.
 
 ## Requirements
@@ -38,7 +38,7 @@ office screens are registered as well.
 - omnisense/omnibase 7.0 or later (7.x), omnibridge/symfony 3.0 or later;
 - Symfony 6, 7 or 8 (config, dependency-injection, form, http-kernel).
 
-Suggested: omnibase/admin, for the back office screens.
+Suggested: omnipack/admin, for the back office screens.
 
 ## Configuration
 

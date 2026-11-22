@@ -49,7 +49,7 @@ After changing `path`, clear the route pool: `bin/console cache:pool:clear
 | `Base\Gallery\Twig\GalleryExtension` | `gallery_albums()`, `gallery_count()`, `gallery_taxa()` |
 | `Base\Gallery\Form\PhotoType` | a photograph in the album's form |
 
-The admin screens are loaded when omnibase/admin is installed.
+The admin screens are loaded when omnipack/admin is installed.
 
 ## Translations
 

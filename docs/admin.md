@@ -5,7 +5,7 @@ order: 36
 
 # The back office
 
-With `omnibase/admin` installed, two screens are registered (they are open
+With `omnipack/admin` installed, two screens are registered (they are open
 to `ROLE_ADMIN`):
 
 | Screen | Controller | |

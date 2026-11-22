@@ -1,5 +1,5 @@
 {
-    "name": "omnibase/gallery",
+    "name": "omnipack/gallery",
     "description": "Albums of photographs for omnibase: an Album is a Thread, its Photos are ordered, one album is one creation.",
     "type": "symfony-bundle",
     "license": "MIT",
@@ -21,11 +21,14 @@
         "symfony/http-kernel": "^6.0|^7.0|^8.0"
     },
     "require-dev": {
-        "omnibase/admin": "^2.0",
+        "omnipack/admin": "^2.0",
         "phpunit/phpunit": "^10.5|^11.0|^12.0"
     },
+    "replace": {
+        "omnibase/gallery": "self.version"
+    },
     "suggest": {
-        "omnibase/admin": "The back office screens: albums, their photographs in order, Publish and Featured."
+        "omnipack/admin": "The back office screens: albums, their photographs in order, Publish and Featured."
     },
     "autoload": {
         "psr-4": {
