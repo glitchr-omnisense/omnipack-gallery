@@ -28,14 +28,20 @@ bin/console assets:install public --symlink --relative                  # bundle
 bin/console cache:pool:clear --all                                      # omnibase keeps the routes in a pool
 ```
 
+The persistence is the site's choice (3.0): the bundle requires no Doctrine package. With
+`omnibridge/doctrine` (the site requires `doctrine/orm` and `doctrine/doctrine-bundle` itself), the tables come from a
+migration, as above; with `omnibridge/eloquent`, from the entities' description - `bin/console omnibridge:schema:create`
+on an empty database, `bin/console omnibridge:schema:update --force` after an upgrade. The entities are found by
+themselves on either.
+
 It needs `omnisense/omnibase` alone; with `omnipack/admin` installed the back
 office screens are registered as well.
 
 ## Requirements
 
 - PHP 8.2 or later;
-- doctrine/orm 2.15 or 3;
-- omnisense/omnibase 7.0 or later (7.x), omnibridge/symfony 3.0 or later;
+- omnisense/omnibase 7.2 or later (7.x), omnibridge/symfony 3.2 or later;
+- a persistence: omnibridge/doctrine (with doctrine/orm and doctrine/doctrine-bundle) or omnibridge/eloquent;
 - Symfony 6, 7 or 8 (config, dependency-injection, form, http-kernel).
 
 Suggested: omnipack/admin, for the back office screens.

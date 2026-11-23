@@ -42,7 +42,7 @@ gallery_controller:
     prefix: /
 ```
 
-Then a migration (`gallery_album`, `gallery_photo`) and
+Then a migration with Doctrine, or `bin/console omnibridge:schema:create` with omnibridge/eloquent (`gallery_album`, `gallery_photo`), and
 `bin/console assets:install` for the stylesheet.
 
 ## Documentation

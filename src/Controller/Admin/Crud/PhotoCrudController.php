@@ -15,7 +15,7 @@ use Base\Field\TextField;
 use Base\Gallery\Controller\Admin\OpenToAdminsTrait;
 use Base\Gallery\Entity\Album;
 use Base\Gallery\Entity\Photo;
-use Symfony\Bridge\Doctrine\Form\Type\EntityType;
+use Base\Field\Type\SelectType;
 
 /**
  * Every photograph of every album, album by album and in order: to find
@@ -54,7 +54,7 @@ class PhotoCrudController extends AbstractCrudController
     public function configureFields(string $pageName): iterable
     {
         yield IdField::new('id')->onlyOnIndex();
-        yield AssociationField::new('album', '@gallery.admin.photo.album')->setFormType(EntityType::class)->setFormTypeOptions(['class' => Album::class])->setColumns(6);
+        yield AssociationField::new('album', '@gallery.admin.photo.album')->setFormType(SelectType::class)->setFormTypeOptions(['class' => Album::class])->setColumns(6);
         yield ImageField::new('file', '@gallery.admin.photo.file')->setColumns(6)->setRequired(false);
         yield IntegerField::new('position', '@gallery.admin.photo.position')->setColumns(2)->setRequired(false);
         yield BooleanField::new('cover', '@gallery.admin.photo.cover')->setColumns(2);
