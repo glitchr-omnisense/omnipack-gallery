@@ -9,7 +9,7 @@ use Base\Admin\Config\Actions;
  * This bundle's screens are written by the site's administrators
  * (ROLE_ADMIN: a teacher, an editor), not only by the super-admin the
  * admin bundle requires by default for anything that writes - as
- * omnibase/estate does. $custom names the screen's own actions (#[AdminAction]).
+ * omnibase/estate does. $custom names the screen's own actions (#[CrudAction]).
  */
 trait OpenToAdminsTrait
 {

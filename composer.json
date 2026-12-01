@@ -24,7 +24,7 @@
         "doctrine/orm": "^2.15|^3.0",
         "omnibridge/doctrine": "^4.0",
         "omnibridge/eloquent": "^2.2",
-        "omnipack/admin": "^2.0",
+        "omnipack/admin": "^2.2",
         "phpunit/phpunit": "^10.5|^11.0|^12.0",
         "symfony/framework-bundle": "^6.4|^7.0|^8.0",
         "symfony/security-bundle": "^6.4|^7.0|^8.0",
@@ -37,6 +37,9 @@
         "omnibridge/doctrine": "The persistence on Doctrine's ORM (base.persistence: doctrine): the bundle reads and writes through it",
         "omnibridge/eloquent": "The persistence on Illuminate's database (base.persistence: eloquent): the bundle reads and writes through it",
         "omnipack/admin": "The back office screens: albums, their photographs in order, Publish and Featured."
+    },
+    "conflict": {
+        "omnipack/admin": "<2.2"
     },
     "autoload": {
         "psr-4": {

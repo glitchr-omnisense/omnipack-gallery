@@ -2,7 +2,6 @@
 
 namespace Base\Gallery\Controller\Admin\Crud;
 
-use Base\Admin\Attribute\AdminAction;
 use Base\Admin\Config\Action;
 use Base\Admin\Config\Actions;
 use Base\Admin\Controller\AbstractCrudController;
@@ -24,7 +23,6 @@ use Base\Entity\Thread\Taxon;
 use Base\Gallery\Form\PhotoType;
 use Base\Contract\UnitOfWork;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
-use Symfony\Component\HttpFoundation\Response;
 use Symfony\Contracts\Service\Attribute\Required;
 
 /**
@@ -125,41 +123,6 @@ class AlbumCrudController extends AbstractCrudController
     {
         $this->tidy($entity);
         parent::updateRecord($unitOfWork, $entity);
-    }
-
-    #[AdminAction('/{entityId}/publish')]
-    public function publish(string $entityId): Response
-    {
-        return $this->change($entityId, fn (Album $album) => $album->publish(), '@gallery.admin.album.flash.published');
-    }
-
-    #[AdminAction('/{entityId}/unpublish')]
-    public function unpublish(string $entityId): Response
-    {
-        return $this->change($entityId, fn (Album $album) => $album->publish(false), '@gallery.admin.album.flash.unpublished');
-    }
-
-    #[AdminAction('/{entityId}/feature')]
-    public function feature(string $entityId): Response
-    {
-        return $this->change($entityId, fn (Album $album) => $album->setFeatured(true), '@gallery.admin.album.flash.featured');
-    }
-
-    #[AdminAction('/{entityId}/unfeature')]
-    public function unfeature(string $entityId): Response
-    {
-        return $this->change($entityId, fn (Album $album) => $album->setFeatured(false), '@gallery.admin.album.flash.unfeatured');
-    }
-
-    private function change(string $entityId, callable $change, string $flash): Response
-    {
-        /** @var Album $album */
-        $album = $this->findEntity($entityId);
-        $change($album);
-        $this->unitOfWork->flush();
-        $this->addFlash('success', $flash);
-
-        return $this->redirectToIndex();
     }
 
     private function tidy(object $album): void
