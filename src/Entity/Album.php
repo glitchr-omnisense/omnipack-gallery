@@ -157,6 +157,18 @@ class Album extends Thread implements LinkableInterface
         return $this;
     }
 
+    /**
+     * A published album always has its date: published without one, it is published now. setState() says it already
+     * (Base\Entity\Thread), but a form whose date is left empty hands null after the state, and the list, newest
+     * first, put an album of no date - neither published nor made on - after every other.
+     */
+    public function setPublishedAt(?\DateTimeInterface $publishedAt): self
+    {
+        parent::setPublishedAt($publishedAt ?? (null !== $this->getState() && $this->isPublished() ? new \DateTime() : null));
+
+        return $this;
+    }
+
     /** Publish it now (or at $at), or take it back to draft. */
     public function publish(bool $published = true, ?\DateTimeInterface $at = null): self
     {

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **Fixed:** an album published without a date is published now. The back office's form hands the state, then the empty
+  date, which took back the one the state had given: the list, newest first, put such an album after every other. An
+  album already saved that way gets its date the next time it is saved.
+
 ## [3.0.0]
 
 Doctrine is the site's choice: the bundle requires no Doctrine package and runs on omnibridge/eloquent as on
