@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [3.0.1]
 
 - **Fixed:** an album published without a date is published now. The back office's form hands the state, then the empty
   date, which took back the one the state had given: the list, newest first, put such an album after every other. An
