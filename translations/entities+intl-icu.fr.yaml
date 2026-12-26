@@ -1,0 +1,9 @@
+# The names of omnipack/gallery's entities, which omnipack/admin titles its screens with
+# (fr of /admin/albums, /admin/photos, and the photographs in an album's form).
+gallery:
+  album:
+    _singular: "album"
+    _plural: "albums"
+  photo:
+    _singular: "photo"
+    _plural: "photos"

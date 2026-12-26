@@ -5,6 +5,9 @@
 - **Fixed:** an album published without a date is published now. The back office's form hands the state, then the empty
   date, which took back the one the state had given: the list, newest first, put such an album after every other. An
   album already saved that way gets its date the next time it is saved.
+- **Fixed:** the album and the photograph have their names, one and several, in French, English and German
+  (`entities`): the photographs of an album's form printed the key `gallery.photo._singular`, and the back office's
+  lists were titled from the class, "Photo". An application's own class of album names itself in its `entities`.
 
 ## [3.0.0]
 
